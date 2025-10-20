@@ -1,11 +1,117 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+    k
+    <title>Multi Step Form</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="form-container">
+        <h1>Signup Form</h1>
+
+        <div class="labels">
+          <div class="label">Name</div>
+          <div class="label">Contact</div>
+          <div class="label">Birth</div>
+          <div class="label">Submit</div>
+        </div>
+
+        <div class="steps">
+          <div class="progress-bar">
+            <div class="indicator"></div>
+          </div>
+
+          <div class="step"><span class="active">1</span><i class="fas fa-check"></i></div>
+          <div class="step"><span class="active">2</span><i class="fas fa-check"></i></div>
+          <div class="step"><span class="active">3</span><i class="fas fa-check"></i></div>
+          <div class="step"><span class="active">4</span><i class="fas fa-check"></i></div>
+        </div>
+
+        <!-- Step 1 -->
+        <div class="input-container active">
+          <h1>Basic Info:</h1>
+          <div class="input-group">
+            <label>First Name</label>
+            <input type="text" class="first-name" required />
+          </div>
+          <div class="input-group">
+            <label>Last Name</label>
+            <input type="text" class="last-name" required />
+          </div>
+          <div class="btns">
+            <button class="prev" disabled>PREVIOUS</button>
+            <button class="next">NEXT</button>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="input-container">
+          <h1>Contact Info:</h1>
+          <div class="input-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="email" required />
+          </div>
+          <div class="input-group">
+            <label>Phone Number</label>
+            <input type="number" class="phone" required />
+          </div>
+          <div class="btns">
+            <button class="prev">PREVIOUS</button>
+            <button class="next">NEXT</button>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="input-container">
+          <h1>Date of Birth:</h1>
+          <div class="input-group">
+            <label>Date</label>
+            <input type="date" class="date" required />
+          </div>
+          <div class="input-group">
+            <label>Gender</label>
+            <select required>
+              <option value="">Select gender</option>
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="btns">
+            <button class="prev">PREVIOUS</button>
+            <button class="next">NEXT</button>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="input-container">
+          <h1>Login Details:</h1>
+          <div class="input-group">
+            <label>Username</label>
+            <input type="text" class="username" required />
+          </div>
+          <div class="input-group">
+            <label>Password</label>
+            <input type="password" class="password" required />
+          </div>
+          <div class="btns">
+            <button class="prev">PREVIOUS</button>
+            <button class="next">SUBMIT</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
 </html>
