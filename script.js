@@ -41,4 +41,24 @@ function updateForm() {
     container.classList.toggle("active", index === currentStep);
   });
 
+  // Focus first input of active section
+  const firstInput =
+    inputContainers[currentStep].querySelector("input, select");
+  if (firstInput) firstInput.focus();
+
+  // Update step indicators
+  steps.forEach((step, index) => {
+    const span = step.querySelector("span");
+    const icon = step.querySelector("i");
+
+    if (index < currentStep) {
+      step.classList.add("active");
+      if (span) span.classList.remove("active");
+      if (icon) icon.classList.add("active");
+    } else {
+      step.classList.remove("active");
+      if (span) span.classList.add("active");
+      if (icon) icon.classList.remove("active");
+    }
+  });
 }
