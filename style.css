@@ -27,6 +27,95 @@
   animation: fadeIn 0.6s ease;
 }
 
+.form-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.labels {
+  display: flex;
+  justify-content: space-between;
+  width: 90%;
+  margin: 0 auto 10px;
+}
+
+.label {
+  font-size: 16px;
+  font-weight: 500;
+  color: #666;
+}
+
+.label.active {
+  color: #cf2379;
+}
+
+.steps {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+  margin: 20px auto 30px;
+}
+
+.progress-bar {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  width: 100%;
+  height: 5px;
+  background-color: #eee;
+  border-radius: 5px;
+  z-index: 1;
+}
+
+.progress-bar .indicator {
+  height: 100%;
+  width: 0%;
+  background: #cf2379;
+  border-radius: 5px;
+  z-index: 2;
+  transition: all 0.3s ease;
+}
+
+.step {
+  z-index: 3;
+  background-color: #fff;
+  font-size: 16px;
+  height: 45px;
+  width: 45px;
+  border: 2px solid #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.step.active {
+  background-color: #cf2379;
+  color: #fff;
+  border-color: #cf2379;
+  animation: pulse 0.4s ease;
+}
+
+.step i {
+  display: none;
+}
+.step span {
+  display: none;
+}
+.step i.active {
+  display: block;
+}
+.step span.active {
+  display: block;
+}
+
 @keyframes fadeIn {
   from {
     opacity: 0;
