@@ -157,6 +157,31 @@
   border-color: #cf2379;
   outline: none;
 }
+.btns {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.btns button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #cf2379;
+  color: #fff;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btns button:hover {
+  background-color: #b31f6b;
+}
+
+.btns button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
 
 @keyframes pulse {
   0% {
