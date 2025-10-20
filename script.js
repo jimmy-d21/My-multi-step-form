@@ -61,4 +61,9 @@ function updateForm() {
       if (icon) icon.classList.remove("active");
     }
   });
+
+  // Update label states
+  labels.forEach((label, index) => {
+    label.classList.toggle("active", index < currentStep);
+  });
 }
