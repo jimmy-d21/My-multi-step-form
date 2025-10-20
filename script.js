@@ -28,9 +28,17 @@ function handleNextStep() {
   if (allFilled) {
     if (currentStep < inputContainers.length - 1) {
       currentStep++;
-      console.log(currentStep);
+      updateForm();
     } else {
       alert("Form Submitted Successfully!");
     }
   }
+}
+
+function updateForm() {
+  // Show the correct form section
+  inputContainers.forEach((container, index) => {
+    container.classList.toggle("active", index === currentStep);
+  });
+
 }
