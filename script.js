@@ -66,4 +66,8 @@ function updateForm() {
   labels.forEach((label, index) => {
     label.classList.toggle("active", index < currentStep);
   });
+
+  // Update progress bar
+  const progress = (currentStep / (steps.length - 1)) * 100;
+  indicator.style.width = `${progress}%`;
 }
